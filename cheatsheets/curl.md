@@ -1,0 +1,6 @@
+- `curl <url>` - gửi GET request và in mã nguồn thô ra màn hình
+- `-O` - tải file về và giữ nguyên tên file gốc
+- `-o` <tên_file> - tải file và thay đổi tên file
+- `-s` - ẩn tiến trình 
+- `-h` - xem hướng dẫn
+- `-k` <https_url> - bỏ qua kiểm tra chứng chỉ SSL
