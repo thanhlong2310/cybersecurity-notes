@@ -4,3 +4,7 @@
 - `-s` - ẩn tiến trình 
 - `-h` - xem hướng dẫn
 - `-k` <https_url> - bỏ qua kiểm tra chứng chỉ SSL
+- `-i` - in Response Headers + Body (gửi bằng GET)
+- `-v` - in chi tiết: kết nối + Request + Response
+- `-H` - thêm/sửa header bất kỳ
+- `-A` - đổi User-Agent
