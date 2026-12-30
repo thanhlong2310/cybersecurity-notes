@@ -8,3 +8,9 @@
 - `-v` - in chi tiết: kết nối + Request + Response
 - `-H` - thêm/sửa header bất kỳ
 - `-A` - đổi User-Agent
+- `-u tài khoản_mật khẩu`
+- `-X POST` - đổi sang POST
+- `-d 'dữ liệu'` - nhét dữ liệu vào Body
+- `-b 'cookie'` - gửi cookie
+- `-L` - tự dộng đi theo trang chuyển hướng 
+- `| jq` - làm đẹp, tô màu, lọc dữ liệu JSON
