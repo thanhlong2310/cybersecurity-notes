@@ -1,0 +1,4 @@
+- `3 loại XSS` :
+    - `Reflected XSS` - input gửi lên server xử lý -> trả ngược lại ngay lập tức -> phải gửi link chứa mã
+    - `Stored XSS` - mã độc lưu thẳng vào database -> ai mở cũng tự động dính
+    - `DOM XSS` - xảy ra hoàn toàn ở Front-end (không đi qua server)
